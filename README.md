@@ -22,7 +22,7 @@ Lately I've been focused on **AI integrations (MCP, agents)**, **SaaS platforms*
 |---|---|---|
 | **[mcp-api-client](https://github.com/molavec/mcp-api-client)** | MCP server that turns any REST API into AI tools from a simple YAML config. Lets LLMs like Claude call your APIs without writing code. | TypeScript · Node.js · MCP |
 | **[Teamspaces](https://teamspaces.online)** | SaaS platform for managing workspaces. | TypeScript · Vue · Nuxt |
-| **[Queonda.ART](https://queonda.art)** | Art platform with an online gallery, an AI agent and a WordPress/Elementor plugin. | Vue · PHP · WordPress |
+| **[Queonda.ART](https://queonda.art)** | Digital marketing and web development agency. | Vue · PHP · WordPress |
 
 More of my work at **[molavec.github.io](https://molavec.github.io)**.
 
